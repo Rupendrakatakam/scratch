@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Scratch
+Comment=One plain-text note, saved as you type
+Exec=scratch %f
+Icon=scratch
+Terminal=false
+Categories=Utility;
+StartupWMClass=scratch
